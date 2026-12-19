@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#E8F5F3"/>
+  <circle cx="676" cy="90" r="72" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="104" cy="368" r="92" fill="#2A8A7E" opacity="0.08"/>
+  <circle cx="140" cy="110" r="20" fill="#2A8A7E" opacity="0.14"/>
+  <circle cx="712" cy="336" r="14" fill="#2E6B9C" opacity="0.15"/>
+
+  <!-- sombra -->
+  <ellipse cx="396" cy="424" rx="92" ry="12" fill="#1B3D5C" opacity="0.10"/>
+
+  <!-- persona de perfil, mirando a la izquierda -->
+  <circle cx="384" cy="80" r="40" fill="#FFFFFF"/>
+  <circle cx="364" cy="74" r="7" fill="#1B3D5C"/>
+  <path d="M380 124
+           C414 124 436 144 440 178
+           L448 326
+           C450 346 440 356 424 356
+           L364 356
+           C350 356 342 348 342 334
+           L342 330
+           C318 328 298 312 298 290
+           C298 268 318 252 342 250
+           L346 186
+           C348 148 358 124 380 124 Z"
+        fill="#FFFFFF"/>
+  <path d="M378 356 L374 414" stroke="#FFFFFF" stroke-width="42" stroke-linecap="round"/>
+  <path d="M414 356 L418 414" stroke="#FFFFFF" stroke-width="42" stroke-linecap="round"/>
+
+  <!-- el bulto en la cicatriz: lo que empuja por donde la pared no cerro -->
+  <circle cx="318" cy="290" r="56" fill="#C69C6D" opacity="0.14"/>
+  <circle cx="318" cy="290" r="34" fill="#C69C6D" opacity="0.28"/>
+  <path d="M388 290 L352 290" stroke="#C69C6D" stroke-width="10" stroke-linecap="round"/>
+  <path d="M334 290 L356 276 L356 304 Z" fill="#C69C6D"/>
+
+  <!-- la cicatriz previa, a escala, sobre el bulto -->
+  <path d="M306 262 C298 278 298 302 306 318" stroke="#1B3D5C" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <g stroke="#1B3D5C" stroke-width="4" stroke-linecap="round" opacity="0.85">
+    <path d="M296 274 L312 272"/><path d="M294 290 L310 290"/><path d="M296 306 L312 308"/>
+  </g>
+</svg>
